@@ -115,13 +115,6 @@ Ongoing algorithmic problem-solving practice in Python.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mathewjerry7&show_icons=true&theme=default&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mathewjerry7&hide_border=true" height="165" alt="GitHub streak" />
-
-</div>
-
-<div align="center">
-
 *Seattle, WA · mathewjerry07@gmail.com*
 
 </div>
